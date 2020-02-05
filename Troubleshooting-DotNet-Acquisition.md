@@ -3,7 +3,7 @@ Thanks for using our extension!  We're sorry for the inconvenience, we are worki
 First off, restart Visual Studio Code and try again. We are aware of the following issues.  Please let us know of any additional issues by clicking on "Report Issue" in the error dialog.
 
 ## Could not find/download: ".NET Core Runtime" with version = 2.2.5
-This most likely indicates your are offline. Please try again when you are connected to the Internet.
+This most likely indicates you are offline or the .NET download website is inaccessible. Please try again later, and make sure you are connected to the Internet.
 
 ## VERSION_ID: unbound variable
 This is a known issue for the dotnet install scripts on Arch Linux, see https://github.com/dotnet/vscode-dotnetcore/issues/11.  You may be able to work around it by using `export VERSION_ID=0` at the terminal, then re-running the install command by hand (see the output window for Azure Resource Manager Tools).
