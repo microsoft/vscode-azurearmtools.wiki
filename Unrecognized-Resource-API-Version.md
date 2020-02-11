@@ -1,4 +1,4 @@
-When authoring an Azure Resource Manager templates, each Azure resource is validated against a known good resource schema. These schemas are created from the Azure REST specification, also knows as the OpenAPI specs. Without a resource schema, the ARM Tools cannot validate that the Azure resource and also cannot offer up IntelliSense.
+When authoring an Azure Resource Manager template, each Azure resource is validated against a known good resource schema. These schemas are created from the Azure REST specification, also known as the OpenAPI specs. Without a resource schema, the ARM Tools cannot validate the Azure resource and also cannot offer up IntelliSense.
 
 For some Azure resource providers, the OpenAPI spec to resource schema process is automated. A full list of these resource providers can be found [here](https://github.com/Azure/azure-resource-manager-schemas/blob/master/generator/whitelist.ts). For others, the process is not yet automated and in many cases, a schema has not been generated for all possible resource versions.
 
