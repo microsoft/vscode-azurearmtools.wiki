@@ -6,6 +6,8 @@ What this means to you is that a template may be crafted with a known good resou
 
 In the following image the `Microsoft.Web/sites' resource has an `apiVersion` of `2016-03-01` which is a valid version for this resource. However, because a resource schema has not been generated for this version, a warning is thrown, which suggests alternate versions to use.
 
+
+
 If you are ok with updating the resource apiVersion, select one of the alternates. Doing so will update the resource to a version with a known good schema and the tools will provide full validation and IntelliSense. If you are not ok with updating the apiVersion, please open an issue on the [Azure Resource Schemas GitHub repository](https://github.com/Azure/azure-resource-manager-schemas).
 
 We are working hard to automate the process across all resource providers and apologize for any inconvenience.
