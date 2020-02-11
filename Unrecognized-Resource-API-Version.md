@@ -4,9 +4,9 @@ For some Azure resource providers, the OpenAPI spec to resource schema process i
 
 What this means to you is that a template may be crafted with a known good resource version, however, the tools will throw a warning that the resource API version must be updated. The resource is also not validated. This is a good indication that a resource schema has not been generated.
 
-In the following image the `Microsoft.Web/sites' resource has an `apiVersion` of `2016-03-01` which is a valid version for this resource. However, because a resource schema has not been generated for this version, a warning is thrown, which suggests alternate versions to use.
+In the following image the `Microsoft.Web/sites` resource has an `apiVersion` of `2016-03-01` which is a valid version for this resource. However, because a resource schema has not been generated for this version, a warning is thrown, which suggests alternate versions to use.
 
-
+![An image where an Azure resource has an unrecognized API version](images/resource-api-issue.png)
 
 If you are ok with updating the resource apiVersion, select one of the alternates. Doing so will update the resource to a version with a known good schema and the tools will provide full validation and IntelliSense. If you are not ok with updating the apiVersion, please open an issue on the [Azure Resource Schemas GitHub repository](https://github.com/Azure/azure-resource-manager-schemas).
 
