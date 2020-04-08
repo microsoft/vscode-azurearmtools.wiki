@@ -2,3 +2,4 @@ These queries can be used when managing repo issues:
 
 * All open issues missing an issue type label (bug, enhancement, needs more info) - [query](https://github.com/microsoft/vscode-azurearmtools/issues?q=is%3Aissue+is%3Aopen+-label%3Abug+-label%3Aenhancement+-label%3A%22needs+more+info%22+)
 * All open issues missing an area label (extension, ported to language server, schema, snippets) - [query](https://github.com/microsoft/vscode-azurearmtools/issues?q=is%3Aissue+is%3Aopen+-label%3Aextension+-label%3A%22ported+to+language+server%22+-label%3Aschema+-label%3Asnippets+)
+* All open issues, with a milestone, without a priority (P1 - P3) - [query](https://github.com/microsoft/vscode-azurearmtools/issues?q=is%3Aissue+is%3Aopen+milestone%3A*+-label%3Ap1+-label%3Ap2+-label%3Ap3+)
