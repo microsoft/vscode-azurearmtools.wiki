@@ -2,7 +2,7 @@ Thanks for using our extension!  We're sorry for the inconvenience, we are worki
 
 First off, restart Visual Studio Code and try again. We are aware of the following issues.  Please let us know of any additional issues by clicking on "Report Issue" in the error dialog.
 
-## Could not find/download: ".NET Core Runtime" with version = 3.1
+## Could not find/download: ".NET Core Runtime" with version = 3.1.x
 If you have met this error, please ensure that you are online and if so see the workaround below for manually installing dotnet. We are aware of some issues with dotnet acquisition and are working to improve this situation.
 
 ## VERSION_ID: unbound variable
