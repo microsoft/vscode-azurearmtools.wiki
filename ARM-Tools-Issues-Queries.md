@@ -5,7 +5,7 @@ These queries can be used when managing repo issues:
 * All open issues, with a milestone, without a priority (P1 - P3) - [query](https://github.com/microsoft/vscode-azurearmtools/issues?q=is%3Aissue+is%3Aopen+milestone%3A*+-label%3Ap1+-label%3Ap2+-label%3Ap3+)
 - [Needs triage review](https://github.com/microsoft/vscode-azurearmtools/labels/triage)
 # Stories
-- [Story specs](is:open label:"story spec")
+- [Story specs](https://github.com/microsoft/vscode-azurearmtools/labels/story%20spec)
 # 0.12.0
 - [Project](https://github.com/microsoft/vscode-azurearmtools/projects/2)
 - [Open issues](https://github.com/microsoft/vscode-azurearmtools/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.12.0)
