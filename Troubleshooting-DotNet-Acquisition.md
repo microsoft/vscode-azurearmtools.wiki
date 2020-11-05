@@ -7,7 +7,7 @@ If all else fails, you can work around this issue by installing .NET Core Runtim
 Once you restart, it should pick up .NET at the new location.  If necessary you can verify the path that is used in the Output window:
 ![output window](https://user-images.githubusercontent.com/6913354/97910380-81ce8b80-1cfe-11eb-9c0e-bc7f2a088960.png)
 
-## Mac 
+## Mac: wget not found
 There's currently a known problem with the .NET install scripts so that they will fail if wget is not on the machine, see https://github.com/dotnet/vscode-dotnet-runtime/issues/133.  You can work around by installing .NET manually (see above) or trying installing wget via `brew install wget` (unverified).
 
 Feel free to enter additional issues [here](https://github.com/microsoft/vscode-azurearmtools/issues).
