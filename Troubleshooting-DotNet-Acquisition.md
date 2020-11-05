@@ -8,7 +8,10 @@ Once you restart, it should pick up .NET at the new location.  If necessary you 
 ![output window](https://user-images.githubusercontent.com/6913354/97910380-81ce8b80-1cfe-11eb-9c0e-bc7f2a088960.png)
 
 ## Mac/Linux: wget not found
-There's currently a known problem with the .NET install scripts so that they will fail if wget is not on the machine, see https://github.com/dotnet/vscode-dotnet-runtime/issues/133.  You can work around by installing .NET manually (see above) or installing wget (unverified solution).
+There's currently a known problem with the .NET install scripts so that they will fail if wget is not on the machine, see https://github.com/dotnet/vscode-dotnet-runtime/issues/133.  You'll likely see this error:
+![image](https://user-images.githubusercontent.com/6913354/98197944-b1d38580-1edc-11eb-89d8-607efc74824f.png)
+
+You can work around by installing .NET manually (see above) or installing wget (unverified solution).
 
 Feel free to enter additional issues [here](https://github.com/microsoft/vscode-azurearmtools/issues).
 
